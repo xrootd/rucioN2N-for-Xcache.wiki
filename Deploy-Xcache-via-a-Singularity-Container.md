@@ -1,5 +1,5 @@
 ## Build a Singularity container image with Xcache built-in
-[xcache.singularity.def](https://github.com/wyang007/rucioN2N-for-Xcache/raw/master/xcache.singularity.def) can be used to build a Singularity image with Xcache inside and preconfigured. For Singularity 2.4, the command is
+[xcache.singularity.def](https://github.com/xrootd/rucioN2N-for-Xcache/raw/master/xcache.singularity.def) can be used to build a Singularity image with Xcache inside and preconfigured. For Singularity 2.4, the command is
 
     sudo singularity build -w xcache.img xcache.singularity.def
 
