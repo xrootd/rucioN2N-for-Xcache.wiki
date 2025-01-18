@@ -31,7 +31,9 @@ The following is an example configuration file for a Xcache cluster using rucioN
         oss.path /xroot:/     r/w
         ofs.osslib   /usr/lib64/libXrdPss.so
         pss.cachelib /usr/lib64/libXrdFileCache.so
-        pss.origin localfile:1094
+        # pss.origin localfile:1094 <-- worked up to ~Xrootd 5.4
+        # Since Xrootd 5.6, set it to "/"
+        pss.origin /
         pss.config streams 16 
         pss.namelib -lfncache -lfn2pfn /usr/lib64/XrdName2NameDCP4RUCIO.so
         pss.ccmlib /usr/lib64/XrdName2NameDCP4RUCIO.so
